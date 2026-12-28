@@ -5,7 +5,7 @@ Aplikasi web berbasis **Streamlit** yang mengklasifikasikan citra MRI otak ke 4 
 
 > ⚠️ Hanya untuk pembelajaran. Bukan alat diagnosis medis.
 
-**🔗 Live demo:** `ISI_LINK_STREAMLIT_APP_DI_SINI`
+**🔗 Live demo:** `https://uap-klasifikasi-tumor-otak.streamlit.app/`
 
 ## 1. Deskripsi proyek
 - **Latar belakang:** tumor otak perlu dikenali sejak dini, dan interpretasi citra MRI membutuhkan tenaga ahli. Proyek ini mengeksplorasi apakah deep learning dengan transfer learning dapat membantu mengklasifikasikan jenis tumor, sekaligus transparan lewat XAI.
@@ -58,9 +58,8 @@ Hasil pada data **Testing** bersih:
 
 | Model | Accuracy | Precision (macro) | Recall (macro) | F1 (macro) |
 |---|---|---|---|---|
-| MobileNetV2 | `ISI` | `ISI` | `ISI` | `ISI` |
-| ResNet50V2 | `ISI` | `ISI` | `ISI` | `ISI` |
-| Ensemble | `ISI` | `ISI` | `ISI` | `ISI` |
+| MobileNetV2 | `0,8845` | `0,8897` | `0,8830` | `0,8809` |
+| ResNet50V2 | `0,9489` | `0,9496` | `0,9481` | `0,9478` |
 
 ![Perbandingan](assets/figures/05_model_comparison.png)
 ![Confusion matrix MobileNetV2](assets/figures/cm_MobileNetV2.png)
