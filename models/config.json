@@ -1,0 +1,13 @@
+{
+  "img_size": [
+    224,
+    224
+  ],
+  "use_crop": true,
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ]
+}

@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#1A6FA0"
+backgroundColor = "#E4EDF2"
+secondaryBackgroundColor = "#EBF3F7"
+textColor = "#16202A"
+font = "sans serif"
+
+[theme.sidebar]
+base = "dark"
+backgroundColor = "#12394A"
+secondaryBackgroundColor = "#1B4C61"
+textColor = "#E6EEF3"
+primaryColor = "#4FB3D9"
+
+[server]
+maxUploadSize = 10

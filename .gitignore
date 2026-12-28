@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.zip
+__pypackages__/
+.pdm-python
+.pdm-build/
