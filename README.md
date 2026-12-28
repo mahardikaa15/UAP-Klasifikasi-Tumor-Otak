@@ -17,10 +17,11 @@ Aplikasi web berbasis **Streamlit** yang mengklasifikasikan citra MRI otak ke 4 
 
 | Tahap | Jumlah |
 |---|---|
-| Asli (Training / Testing) | `ISI` / `ISI` |
-| Duplikat di Training dihapus | `ISI` |
-| Kebocoran Training→Testing dihapus | `ISI` |
-| Akhir (Training / Testing) | `ISI` / `ISI` |
+| Asli (Training / Testing) | `5.600` / `1.600` |
+| Duplikat di Training dihapus | `171` |
+| Duplikat di Testing dihapus | `16` |
+| Kebocoran Training→Testing dihapus | `0` |
+| Akhir (Training / Testing) | `5.429` / `1.584` |
 
 Preprocessing: hapus duplikat (MD5), crop margin hitam, resize 224×224, augmentasi saat training (flip, rotasi, zoom, kontras), class weight.
 
