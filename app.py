@@ -400,7 +400,7 @@ with tab_about:
 <div class="about">
 
 ### Dataset
-Brain Tumor MRI Dataset (Masoud Nickparvar, Kaggle): 7.023 citra MRI otak dalam empat kelas, yaitu glioma,
+Brain Tumor MRI Dataset (Masoud Nickparvar, Kaggle): 7.200 citra MRI otak dalam empat kelas, yaitu glioma,
 meningioma, tidak ada tumor, dan tumor pituitari. Data ini gabungan dari figshare, SARTAJ, dan Br35H.
 Sumber: https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
 
