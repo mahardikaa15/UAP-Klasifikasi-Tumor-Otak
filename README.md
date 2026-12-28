@@ -5,7 +5,7 @@ Aplikasi web berbasis **Streamlit** yang mengklasifikasikan citra MRI otak ke 4 
 
 > ⚠️ Hanya untuk pembelajaran. Bukan alat diagnosis medis.
 
-**🔗 Live demo:** `https://uap-klasifikasi-tumor-otak.streamlit.app/`
+**🔗 Live demo:** https://uap-klasifikasi-tumor-otak.streamlit.app/
 
 ## 1. Deskripsi proyek
 - **Latar belakang:** tumor otak perlu dikenali sejak dini, dan interpretasi citra MRI membutuhkan tenaga ahli. Proyek ini mengeksplorasi apakah deep learning dengan transfer learning dapat membantu mengklasifikasikan jenis tumor, sekaligus transparan lewat XAI.
@@ -13,7 +13,7 @@ Aplikasi web berbasis **Streamlit** yang mengklasifikasikan citra MRI otak ke 4 
 - **Kelas:** glioma, meningioma, notumor, pituitary.
 
 ## 2. Dataset
-[Brain Tumor MRI Dataset — Masoud Nickparvar (Kaggle)](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset), 7.023 citra, gabungan figshare, SARTAJ, dan Br35H.
+[Brain Tumor MRI Dataset — Masoud Nickparvar (Kaggle)](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset), 7.200 citra, gabungan figshare, SARTAJ, dan Br35H.
 
 | Tahap | Jumlah |
 |---|---|
